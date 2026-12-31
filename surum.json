@@ -1,20 +1,22 @@
 {
   "dosyalar": {
     "linux": {
-      "ad": "SinifYonetimi-Kurulum-0.30.0.deb",
-      "boy": 18230380,
-      "ozet": "87d4d031e8a0b42d9118f8f85d50b0590a41cdba80d4d4d6d608594cd3fb14f2"
+      "ad": "SinifYonetimi-Kurulum-0.31.0.deb",
+      "boy": 18254042,
+      "ozet": "bc140a78615a34800469bbcca1382b7d5c70fa4195cf62b732b580d62403ca19"
     },
     "windows": {
-      "ad": "SinifYonetimi-Kurulum-0.30.0.exe",
-      "boy": 39533568,
-      "ozet": "92b67f03bc8193a6d665d7e85b8d9611c86e3770730bd73b5f693f05eb8c2ba1"
+      "ad": "SinifYonetimi-Kurulum-0.31.0.exe",
+      "boy": 39633920,
+      "ozet": "238470d6d1ffac1aa79cb03f18e24fb96561d14488ed151d31a3f9391709aa75"
     }
   },
-  "surum": "0.30.0",
+  "surum": "0.31.0",
   "tarih": "2026-12-31",
   "yenilikler": [
-    "Kendiliğinden bakım: seçtiğiniz gün ve saatte bilgisayarları açar, programları kurar, kapatır",
-    "Her programın hangi bilgisayara kurulduğunu izler, eksik kalanı sonraki bakımda tamamlar"
+    "Bakım: donmuş bilgisayarlar tek seferde çözülür, bütün programlar kurulur, yeniden dondurulur",
+    "Öğretmen bilgisayarı bakım için uykudan uyanır, oturum açılmadan da çalışır",
+    "Android uygulamasından öğretmen bilgisayarını açma, bakımı başlatma (okulun ağında)",
+    "Öğrenci programı sürümleri: özet, kapalı bilgisayarların son bağlantısı, kartta sürüm numarası"
   ]
 }
