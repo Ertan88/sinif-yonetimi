@@ -2,9 +2,9 @@
 
 Bilgisayar laboratuvarları için sınıf yönetim programının kurulum dosyaları.
 
-- **Windows:** `SinifYonetimi-Kurulum-0.28.1.exe`
-- **Pardus / Debian:** `SinifYonetimi-Kurulum-0.28.1.deb`
-- **Android telefon:** `SinifYonetimi-Telefon-0.28.1.apk`
+- **Windows:** `SinifYonetimi-Kurulum-0.29.0.exe`
+- **Pardus / Debian:** `SinifYonetimi-Kurulum-0.29.0.deb`
+- **Android telefon:** `SinifYonetimi-Telefon-0.29.0.apk`
 
 Dosyaya tıklayıp **Download raw file** düğmesiyle indirin. Aynı kurulum dosyası öğretmen ve öğrenci bilgisayarı içindir.
 

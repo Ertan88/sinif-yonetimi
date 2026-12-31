@@ -1,20 +1,23 @@
 {
   "dosyalar": {
     "linux": {
-      "ad": "SinifYonetimi-Kurulum-0.28.1.deb",
-      "boy": 18119664,
-      "ozet": "bbe4d1c13b96d89754e47c39d81f51da65bc1a2ce25b5172578a46e40dd502eb"
+      "ad": "SinifYonetimi-Kurulum-0.29.0.deb",
+      "boy": 18199938,
+      "ozet": "7cccdb586a51d00a8ea755fc974794a02f4c26e9e90d2a313b8a36abb51d1b9f"
     },
     "windows": {
-      "ad": "SinifYonetimi-Kurulum-0.28.1.exe",
-      "boy": 39225344,
-      "ozet": "0af26f7883bec02cbb9bb8e82bc3a766534f091df17df7a847de5d280bc28e7d"
+      "ad": "SinifYonetimi-Kurulum-0.29.0.exe",
+      "boy": 39439872,
+      "ozet": "8aead58792422e1cd80033e132bd6482c6bc813df8dfd93ddbe52dee80f3084d"
     }
   },
-  "surum": "0.28.1",
+  "surum": "0.29.0",
   "tarih": "2026-12-31",
   "yenilikler": [
-    "İnternetten güncelleme adresi eklendi",
-    "Geliştiriciye mesaj e-posta programında açılır"
+    "Gemini ile sınav sorusu, ders planı ve çalışma kâğıdı taslağı (kendi anahtarınızla)",
+    "Kazanım analizi: sınıfın hangi konuda zorlandığı",
+    "Kod çalışması: öğrenci Python ya da HTML yazar, siz canlı görür ve denersiniz",
+    "Hazır site engelleme listeleri",
+    "Gün sonu kapatmasını 30 dakika erteleme, oturma planını yazdırma"
   ]
 }
