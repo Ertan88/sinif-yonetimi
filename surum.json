@@ -1,23 +1,20 @@
 {
   "dosyalar": {
     "linux": {
-      "ad": "SinifYonetimi-Kurulum-0.29.0.deb",
-      "boy": 18199938,
-      "ozet": "7cccdb586a51d00a8ea755fc974794a02f4c26e9e90d2a313b8a36abb51d1b9f"
+      "ad": "SinifYonetimi-Kurulum-0.30.0.deb",
+      "boy": 18230380,
+      "ozet": "87d4d031e8a0b42d9118f8f85d50b0590a41cdba80d4d4d6d608594cd3fb14f2"
     },
     "windows": {
-      "ad": "SinifYonetimi-Kurulum-0.29.0.exe",
-      "boy": 39439872,
-      "ozet": "8aead58792422e1cd80033e132bd6482c6bc813df8dfd93ddbe52dee80f3084d"
+      "ad": "SinifYonetimi-Kurulum-0.30.0.exe",
+      "boy": 39533568,
+      "ozet": "92b67f03bc8193a6d665d7e85b8d9611c86e3770730bd73b5f693f05eb8c2ba1"
     }
   },
-  "surum": "0.29.0",
+  "surum": "0.30.0",
   "tarih": "2026-12-31",
   "yenilikler": [
-    "Gemini ile sınav sorusu, ders planı ve çalışma kâğıdı taslağı (kendi anahtarınızla)",
-    "Kazanım analizi: sınıfın hangi konuda zorlandığı",
-    "Kod çalışması: öğrenci Python ya da HTML yazar, siz canlı görür ve denersiniz",
-    "Hazır site engelleme listeleri",
-    "Gün sonu kapatmasını 30 dakika erteleme, oturma planını yazdırma"
+    "Kendiliğinden bakım: seçtiğiniz gün ve saatte bilgisayarları açar, programları kurar, kapatır",
+    "Her programın hangi bilgisayara kurulduğunu izler, eksik kalanı sonraki bakımda tamamlar"
   ]
 }
