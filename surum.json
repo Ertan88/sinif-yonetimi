@@ -1,20 +1,21 @@
 {
   "dosyalar": {
     "linux": {
-      "ad": "SinifYonetimi-Kurulum-0.32.1.deb",
-      "boy": 18286740,
-      "ozet": "25af8e27cf168d5b0e93ce864a42daf299a9c37370d0edd90ee26e4db2764680"
+      "ad": "SinifYonetimi-Kurulum-0.33.0.deb",
+      "boy": 18291480,
+      "ozet": "e90cc8408e4792749a547ce88f0e5baf44db9b3cf44d94880e02a829a64cdc10"
     },
     "windows": {
-      "ad": "SinifYonetimi-Kurulum-0.32.1.exe",
-      "boy": 39694336,
-      "ozet": "77c894cad2359a93dba379ebe1e6e1b199ffea8f1013f3e2daa6cbc8b2f0565b"
+      "ad": "SinifYonetimi-Kurulum-0.33.0.exe",
+      "boy": 39716864,
+      "ozet": "14f8b9703cb410d739b355408ae6536f22901eac8b5d54b3028da8dc096aa354"
     }
   },
-  "surum": "0.32.1",
+  "surum": "0.33.0",
   "tarih": "2026-12-31",
   "yenilikler": [
-    "Android uygulamasında düğmeye basınca çıkan köşeli dikdörtgen kalktı",
-    "Evden istek: telefondan bırakılan işi bilgisayar her günkü açılış saatinde yapar"
+    "İstek yapan öğrencinin ekranı büyür, ötekiler bulanıklaşır; takıldı kırmızı, el kaldırdı sarı, mesaj mavi",
+    "Aynı anda gelen istekler sıraya girer, çok kişi birden isterse bant sayıyı yazar",
+    "Tamam ve Sonra öğrencinin ekranında cevap çıkarır; yazıyı ve süresini siz belirlersiniz"
   ]
 }
