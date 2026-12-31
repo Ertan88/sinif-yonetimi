@@ -1,0 +1,20 @@
+{
+  "dosyalar": {
+    "linux": {
+      "ad": "SinifYonetimi-Kurulum-0.28.1.deb",
+      "boy": 18119664,
+      "ozet": "bbe4d1c13b96d89754e47c39d81f51da65bc1a2ce25b5172578a46e40dd502eb"
+    },
+    "windows": {
+      "ad": "SinifYonetimi-Kurulum-0.28.1.exe",
+      "boy": 39225344,
+      "ozet": "0af26f7883bec02cbb9bb8e82bc3a766534f091df17df7a847de5d280bc28e7d"
+    }
+  },
+  "surum": "0.28.1",
+  "tarih": "2026-12-31",
+  "yenilikler": [
+    "İnternetten güncelleme adresi eklendi",
+    "Geliştiriciye mesaj e-posta programında açılır"
+  ]
+}
