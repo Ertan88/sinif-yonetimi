@@ -1,22 +1,20 @@
 {
   "dosyalar": {
     "linux": {
-      "ad": "SinifYonetimi-Kurulum-0.31.0.deb",
-      "boy": 18254042,
-      "ozet": "bc140a78615a34800469bbcca1382b7d5c70fa4195cf62b732b580d62403ca19"
+      "ad": "SinifYonetimi-Kurulum-0.32.0.deb",
+      "boy": 18285994,
+      "ozet": "e74f20ca59227d3ce3195d9516614bdad01bc8b1d8f0fb03a97f0f76ea4d3b3e"
     },
     "windows": {
-      "ad": "SinifYonetimi-Kurulum-0.31.0.exe",
-      "boy": 39633920,
-      "ozet": "238470d6d1ffac1aa79cb03f18e24fb96561d14488ed151d31a3f9391709aa75"
+      "ad": "SinifYonetimi-Kurulum-0.32.0.exe",
+      "boy": 39693824,
+      "ozet": "49b123450b88f5a80518880a8023954fa8229ed2c944a412cc0f5c6880032f97"
     }
   },
-  "surum": "0.31.0",
+  "surum": "0.32.0",
   "tarih": "2026-12-31",
   "yenilikler": [
-    "Bakım: donmuş bilgisayarlar tek seferde çözülür, bütün programlar kurulur, yeniden dondurulur",
-    "Öğretmen bilgisayarı bakım için uykudan uyanır, oturum açılmadan da çalışır",
-    "Android uygulamasından öğretmen bilgisayarını açma, bakımı başlatma (okulun ağında)",
-    "Öğrenci programı sürümleri: özet, kapalı bilgisayarların son bağlantısı, kartta sürüm numarası"
+    "Evden istek: telefondan bırakılan işi bilgisayar her günkü açılış saatinde yapar",
+    "İstekler: öğrenci bilgisayarlarını açma, bakım, kapatma, öğretmen bilgisayarını açık bırakma"
   ]
 }
