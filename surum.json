@@ -1,20 +1,20 @@
 {
   "dosyalar": {
     "linux": {
-      "ad": "SinifYonetimi-Kurulum-0.32.0.deb",
-      "boy": 18285994,
-      "ozet": "e74f20ca59227d3ce3195d9516614bdad01bc8b1d8f0fb03a97f0f76ea4d3b3e"
+      "ad": "SinifYonetimi-Kurulum-0.32.1.deb",
+      "boy": 18286740,
+      "ozet": "25af8e27cf168d5b0e93ce864a42daf299a9c37370d0edd90ee26e4db2764680"
     },
     "windows": {
-      "ad": "SinifYonetimi-Kurulum-0.32.0.exe",
-      "boy": 39693824,
-      "ozet": "49b123450b88f5a80518880a8023954fa8229ed2c944a412cc0f5c6880032f97"
+      "ad": "SinifYonetimi-Kurulum-0.32.1.exe",
+      "boy": 39694336,
+      "ozet": "77c894cad2359a93dba379ebe1e6e1b199ffea8f1013f3e2daa6cbc8b2f0565b"
     }
   },
-  "surum": "0.32.0",
+  "surum": "0.32.1",
   "tarih": "2026-12-31",
   "yenilikler": [
-    "Evden istek: telefondan bırakılan işi bilgisayar her günkü açılış saatinde yapar",
-    "İstekler: öğrenci bilgisayarlarını açma, bakım, kapatma, öğretmen bilgisayarını açık bırakma"
+    "Android uygulamasında düğmeye basınca çıkan köşeli dikdörtgen kalktı",
+    "Evden istek: telefondan bırakılan işi bilgisayar her günkü açılış saatinde yapar"
   ]
 }
